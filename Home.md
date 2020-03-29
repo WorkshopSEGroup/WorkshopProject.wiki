@@ -4,8 +4,6 @@ Welcome to the Workshop Project wiki!
 
 ## Versions
 
-- [Requirements](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Requirements)
-
 - [Architecture](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Architecture)
 
 - [White Class Diagram](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Class-Diagram)
