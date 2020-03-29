@@ -6,7 +6,7 @@ Welcome to the Workshop Project wiki!
 
 - Requirements
 
-- Architecture
+- [Architecture](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Architecture)
 
 - White Class Diagram
 
