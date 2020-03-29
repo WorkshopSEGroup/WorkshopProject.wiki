@@ -1,0 +1,1 @@
+![Architacture_Diagram_WSEP202_V1](https://user-images.githubusercontent.com/37405170/77838156-dcf13c00-7179-11ea-9b42-7e84ffb45119.jpg)
