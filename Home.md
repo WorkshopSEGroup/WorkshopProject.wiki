@@ -18,3 +18,7 @@ Welcome to the Workshop Project wiki!
 > - Yarin Cohen
 > - Anna Miroshnichenko
 > - Eytan Ivan
+
+# Personal presentations
+> - [_GitHub by Einat Shoval.pptx](https://github.com/WorkshopSEGroup/WorkshopProject/files/4398531/_GitHub.by.Einat.Shoval.pptx)
+
