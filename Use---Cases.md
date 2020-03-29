@@ -13,4 +13,5 @@
 > - [UC 4.1](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.1_V0)
 > - [UC 4.3](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.3_V0)
 > - [UC 4.5](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.5_V0)
-
+> - [UC 4.6](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.6_V0)
+> - [UC 4.7](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.7_V0)
