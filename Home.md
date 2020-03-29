@@ -20,6 +20,6 @@ Welcome to the Workshop Project wiki!
 > - Eytan Ivan
 
 # Personal presentations
-[_GitHub by Einat Shoval.pptx](https://github.com/WorkshopSEGroup/WorkshopProject/files/4398708/_GitHub.by.Einat.Shoval.pptx)
+[GitHub.pptx](https://github.com/WorkshopSEGroup/WorkshopProject/files/4398708/_GitHub.by.Einat.Shoval.pptx)
 
 
