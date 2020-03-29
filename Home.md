@@ -12,11 +12,9 @@ Welcome to the Workshop Project wiki!
 
 - [Use - Cases](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Use---Cases)
 
-
-
 ## Authors
-- Einat Shoval 
-- Eden Tam
-- Yarin Cohen
-- Anna Miroshnichenko
-- Eytan Ivan
+> - Einat Shoval 
+> - Eden Tam
+> - Yarin Cohen
+> - Anna Miroshnichenko
+> - Eytan Ivan
