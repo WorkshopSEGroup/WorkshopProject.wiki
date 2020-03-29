@@ -4,3 +4,4 @@
 > - [UC 2.3](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.3_V0)
 > - [UC 2.4](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.4_V0)
 > - [UC 2.5](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.5_V0)
+> - [UC 2.6](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.6_V0)
