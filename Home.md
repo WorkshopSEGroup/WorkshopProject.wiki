@@ -2,7 +2,7 @@
 
 Welcome to the Workshop Project wiki!
 
-## Version 0 - Modeling
+## Versions
 
 - [Requirements](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Requirements)
 
