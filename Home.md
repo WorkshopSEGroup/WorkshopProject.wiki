@@ -11,3 +11,12 @@ Welcome to the Workshop Project wiki!
 - [White Class Diagram](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Class-Diagram)
 
 - [Use - Cases](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Use---Cases)
+
+
+
+## Authors
+- Einat Shoval 
+- Eden Tam
+- Yarin Cohen
+- Anna Miroshnichenko
+- Eytan Ivan
