@@ -4,10 +4,10 @@ Welcome to the Workshop Project wiki!
 
 ## Version 0 - Modeling
 
-- Requirements
+- [Requirements](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Requirements)
 
 - [Architecture](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Architecture)
 
-- White Class Diagram
+- [White Class Diagram](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Class-Diagram)
 
-- Use - Cases
+- [Use - Cases](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Use---Cases)
