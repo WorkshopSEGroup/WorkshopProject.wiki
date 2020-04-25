@@ -2,7 +2,7 @@
 
 Welcome to the Workshop Project wiki!
 
-## Versions
+## Diagrams
 
 - [Glossary](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Glossary)
 
