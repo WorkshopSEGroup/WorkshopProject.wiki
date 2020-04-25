@@ -21,5 +21,7 @@ Welcome to the Workshop Project wiki!
 
 # Personal presentations
 [GitHub.pptx](https://github.com/WorkshopSEGroup/WorkshopProject/files/4398708/_GitHub.by.Einat.Shoval.pptx)
+[WebSocket by Eytan Ivan Reuven] [Websocket by Eytan Ivan Reuven.pptx](https://github.com/WorkshopSEGroup/WorkshopProject/files/4534340/Websocket.by.Eytan.Ivan.Reuven.pptx)
+
 
 
