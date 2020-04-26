@@ -2,6 +2,10 @@
 
 Welcome to the Workshop Project wiki!
 
+This is the most legendary project you will ever see!!
+
+### Lets take a look, shall we?
+
 ## Diagrams
 
 - [Glossary](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Glossary)
@@ -12,9 +16,11 @@ Welcome to the Workshop Project wiki!
 
 - [Use - Cases](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Use---Cases)
 
-- [Proof of Existence]
+- [Proof of Existence](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Proof-of-Existence)
 
-- [Proof of Existence]
+- [Improvement Documentation](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Improvement-Documentation)
+
+- [Version Summarize](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summarize)
 
 ## Authors
 > - Yarin Cohen
