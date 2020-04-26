@@ -6,4 +6,4 @@
 ![Version Summarize V1-6](https://user-images.githubusercontent.com/37574965/80295954-ef15c880-877f-11ea-8978-b45644f59a97.jpg)
 ![Version Summarize V1-7](https://user-images.githubusercontent.com/37574965/80295956-f0df8c00-877f-11ea-8645-72866f858463.jpg)
 ![Version Summarize V1-8](https://user-images.githubusercontent.com/37574965/80295957-f210b900-877f-11ea-9aca-49ce2b94b196.jpg)
-![Version Summarize V1-9](https://user-images.githubusercontent.com/37574965/80295960-f4731300-877f-11ea-9482-c79ce07412c0.jpg)
+![Version Summarize V1-9](https://user-images.githubusercontent.com/37574965/80296224-c1318380-8781-11ea-91b3-d45853d902f5.jpg)
