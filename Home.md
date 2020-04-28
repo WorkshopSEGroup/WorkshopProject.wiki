@@ -23,11 +23,11 @@ This is the most legendary project you will ever see!!
 - [Version Summarize](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summarize)
 
 ## Authors
-> - Yarin Cohen
-> - Anna Miroshnichenko
-> - Eytan-Ivan Reuven
 > - Einat Shoval 
 > - Eden Tam
+> - Anna Miroshnichenko
+> - Yarin Cohen
+> - Eytan-Ivan Reuven
 
 # Personal presentations
 [GitHub by Einat Shoval.pptx](https://github.com/WorkshopSEGroup/WorkshopProject/files/4398708/_GitHub.by.Einat.Shoval.pptx)
