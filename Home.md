@@ -16,6 +16,8 @@ This is the most legendary project you will ever see!!
 
 - [Use - Cases](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Use---Cases)
 
+- [StateChart](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/StateChart)
+
 - [Proof of Existence](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Proof-of-Existence)
 
 - [Improvement Documentation](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Improvement-Documentation)
