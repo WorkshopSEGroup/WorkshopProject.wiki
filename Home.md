@@ -18,6 +18,8 @@ This is the most legendary project you will ever see!!
 
 - [StateChart](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/StateChart)
 
+- [GUI Requirements](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/GUIrequirements)
+
 - [Proof of Existence](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Proof-of-Existence)
 
 - [Improvement Documentation](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Improvement-Documentation)
