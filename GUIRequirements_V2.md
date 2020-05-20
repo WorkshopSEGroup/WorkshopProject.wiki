@@ -1,0 +1,5 @@
+![Graphical User Interface Characteristics-page-001](https://user-images.githubusercontent.com/37544240/82505209-d0e48380-9b05-11ea-9682-9c1de26f1f85.jpg)
+![Graphical User Interface Characteristics-page-002](https://user-images.githubusercontent.com/37544240/82505213-d215b080-9b05-11ea-92e2-354a14db7458.jpg)
+![Graphical User Interface Characteristics-page-003](https://user-images.githubusercontent.com/37544240/82505218-d346dd80-9b05-11ea-821e-403290d33e43.jpg)
+![Graphical User Interface Characteristics-page-004](https://user-images.githubusercontent.com/37544240/82505222-d510a100-9b05-11ea-9430-a6d47e86ec01.jpg)
+![Graphical User Interface Characteristics-page-005](https://user-images.githubusercontent.com/37544240/82505224-d6da6480-9b05-11ea-9453-e3afe10a6816.jpg)
