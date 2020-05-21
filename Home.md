@@ -38,7 +38,7 @@ This is the most legendary project you will ever see!!
 
 [Websocket by Eytan Ivan Reuven.pptx](https://github.com/WorkshopSEGroup/WorkshopProject/files/4534340/Websocket.by.Eytan.Ivan.Reuven.pptx)
 
-[ORMs by Eden Tam.pptx]
-(https://github.com/WorkshopSEGroup/WorkshopProject/files/4660002/V2.presentation.pptx)
+[ORMs by Eden Tam.pptx](https://github.com/WorkshopSEGroup/WorkshopProject/files/4660002/V2.presentation.pptx)
+
 
 
