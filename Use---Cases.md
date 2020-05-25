@@ -44,7 +44,7 @@
 > - [UC 7 - Commit Transaction on Payment System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/U.C-7-V1)
 > - [UC 8 - Commit Transaction on Delivery System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/U.C-8-V1)
 
-# Version 2
+# Version 2 - Presentation 
 ## Version 1 - Refactoring
 > - [UC 2.8 - Purchase Products](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.8_Refactoring_v1)
 ## Version 2 - Documentation 
@@ -71,7 +71,7 @@
 > - [UC 7 - Commit Transaction on Payment System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-7_V2)
 > - [UC 8 - Commit Transaction on Delivery System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-8_V2)
 
-# Version 3 - ?
+# Version 3 - Persistence
 > - [UC 1.1 - System Initialization](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-1.1_V3)
 > - [UC 2.2 - Register](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.2_V3)
 > - [UC 2.3 - Login](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.3_V3)
