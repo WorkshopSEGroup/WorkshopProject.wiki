@@ -47,7 +47,7 @@
 # Version 2
 ## Version 1 - Refactoring
 > - [UC 2.8 - Purchase Products](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.8_Refactoring_v1)
-## Version 2 - Dodumentation 
+## Version 2 - Documentation 
 > - [UC 1.1 - System Initialization](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-1.1_V2)
 > - [UC 2.2 - Register](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.2_V2)
 > - [UC 2.3 - Login](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.3_V2)
@@ -70,10 +70,11 @@
 > - [UC 6.4 - View Purchase History Of Users And Stores](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-6.4_V2)
 > - [UC 7 - Commit Transaction on Payment System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-7_V2)
 > - [UC 8 - Commit Transaction on Delivery System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-8_V2)
+
 # Version 3 - ?
 > - [UC 1.1 - System Initialization](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-1.1_V3)
-> - [UC 2.2 - Register](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.2_V0)
-> - [UC 2.3 - Login](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.3_V0)
+> - [UC 2.2 - Register](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.2_V3)
+> - [UC 2.3 - Login](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.3_V3)
 > - [UC 2.4 - View Stores' Info And Products](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.4_V0)
 > - [UC 2.5 - Search Products](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.5_V0)
 > - [UC 2.6 - Save Products To Basket](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.6_V0)
