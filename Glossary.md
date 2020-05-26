@@ -5,4 +5,4 @@
 # Version 2 - Presentation
 > - [Glossary V2](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Glossary_V2)
 # Version 3 - Persistence
-> - [Glossary V2](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Glossary_V3)
+> - [Glossary V2](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Glossary_V2)
