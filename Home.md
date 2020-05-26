@@ -22,7 +22,7 @@ This is the most legendary project you will ever see!!
 
 - [Improvement Documentation](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Improvement-Documentation)
 
-- [Version Summarize](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summarize)
+- [Version's Summary](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summarize)
 
 ## Authors
 > - Einat Shoval 
