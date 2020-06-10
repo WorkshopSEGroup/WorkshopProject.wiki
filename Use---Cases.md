@@ -85,7 +85,7 @@
 > - [UC 3.7 - View Personal Purchase History](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-3.7_V3)
 > - [UC 4.1 - Manage Stock](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.1_V3)
 > - [UC 4.3 - Appoint Additional Owner](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.3_V3)
-> - [UC 4.5 - Remove Store Manager](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.4_V3)
+> - [UC 4.4 - Remove Owner](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.4_V3)
 > - [UC 4.5 - Appoint Store Manager](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.5_V3)
 > - [UC 4.6 - Edit Managers' Permissions](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.6_V3)
 > - [UC 4.7 - Remove Store Manager](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.7_V3)
