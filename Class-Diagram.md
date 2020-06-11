@@ -4,5 +4,8 @@
 # Version 1 - Implementation
 > [White Class Diagram](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/White-Class-Diagram-V1)
 
-# Version 2 
+# Version 2 - Presentation
 > [White Class Diagram](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Class_Diagram_V2)
+
+# Version 3 - Persistence
+> [White Class Diagram](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Class_Diagram_V3)
