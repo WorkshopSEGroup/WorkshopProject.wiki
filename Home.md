@@ -38,6 +38,6 @@ This is the most legendary project you will ever see!!
 
 [ORMs by Eden Tam.pptx](https://github.com/WorkshopSEGroup/WorkshopProject/files/4660191/V2.presentation.pptx)
 
-[Stress and Load Testing by Anna Miroshnichenko.pptx](https://github.com/WorkshopSEGroup/WorkshopProject/files/4660191/V2.presentation.pptx)
+[Stress and Load Testing by Anna Miroshnichenko.pptx](https://github.com/WorkshopSEGroup/WorkshopProject/files/4762281/Stress.and.Load.Testing.pptx)
 
 
