@@ -3,4 +3,4 @@
 # Version 2 - Presentation
 [Version Summary](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summarize-V2)
 # Version 3 - Persistence
-[Version Summary](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summarize-V3)
+[Version Summary](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summary-V3)
