@@ -1,0 +1,1 @@
+![Architecture V2](https://user-images.githubusercontent.com/26650655/84333695-2954f100-ab99-11ea-898d-ee01316cdf67.jpg)
