@@ -95,3 +95,29 @@
 > - [UC 6.4 - View Purchase History Of Users And Stores](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-6.4_V3)
 > - [UC 7 - Commit Transaction on Payment System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-7_V3)
 > - [UC 8 - Commit Transaction on Delivery System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-8_V3)
+
+# Version 4 - Final
+> - [UC 1.1 - System Initialization](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-1.1_V3) - TODO
+> - [UC 2.2 - Register](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.2_V3)
+> - [UC 2.3 - Login](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.3_V3)
+> - [UC 2.4 - View Stores' Info And Products](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.4_V3)
+> - [UC 2.5 - Search Products](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.5_V3)
+> - [UC 2.6 - Save Products To Basket](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.6_V3)
+> - [UC 2.7 - View And Update Shopping Cart](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.7_V3)
+> - [UC 2.8 - Purchase Products](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.8_V3) - TODO
+> - [UC 3.1 - Logout](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-3.1_V3)
+> - [UC 3.2 - Open Store](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-3.2_V3)
+> - [UC 3.7 - View Personal Purchase History](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-3.7_V3)
+> - [UC 4.1 - Manage Stock](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.1_V3)
+> - [UC 4.2 - Define and edit policies](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.2_V3)
+> - [UC 4.3 - Appoint Additional Owner](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.3_V3) - TODO
+> - [UC 4.4 - Remove Owner](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.4_V3)
+> - [UC 4.5 - Appoint Store Manager](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.5_V3)
+> - [UC 4.6 - Edit Managers' Permissions](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.6_V3)
+> - [UC 4.7 - Remove Store Manager](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.7_V3)
+> - [UC 4.10 - View Stores' Purchase History](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.10_V3)
+> - [UC 5.1 - Manage Store](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-5.1_V3)
+> - [UC 6.4 - View Purchase History Of Users And Stores](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-6.4_V3)
+> - [UC 6.5 - View Daily Cuts Statistics Of Users](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-6.5_V4) - TODO
+> - [UC 7 - Commit Transaction on Payment System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-7_V3)
+> - [UC 8 - Commit Transaction on Delivery System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-8_V3)
