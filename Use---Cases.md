@@ -97,7 +97,7 @@
 > - [UC 8 - Commit Transaction on Delivery System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-8_V3)
 
 # Version 4 - Final
-> - [UC 1.1 - System Initialization](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-1.1_V4) - TODO
+> - [UC 1.1 - System Initialization](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-1.1_V4) 
 > - [UC 2.2 - Register](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.2_V4)
 > - [UC 2.3 - Login](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.3_V4)
 > - [UC 2.4 - View Stores' Info And Products](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.4_V4)
@@ -110,7 +110,7 @@
 > - [UC 3.7 - View Personal Purchase History](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-3.7_V4)
 > - [UC 4.1 - Manage Stock](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.1_V4)
 > - [UC 4.2 - Define and edit policies](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.2_V4)
-> - [UC 4.3 - Appoint Additional Owner](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.3_V4) - TODO
+> - [UC 4.3 - Appoint Additional Owner](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.3_V4) 
 > - [UC 4.4 - Remove Owner](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.4_V4)
 > - [UC 4.5 - Appoint Store Manager](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.5_V4)
 > - [UC 4.6 - Edit Managers' Permissions](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.6_V4)
