@@ -20,8 +20,6 @@ This is the most legendary project you will ever see!!
 
 - [Proof of Existence](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Proof-of-Existence)
 
-- [Statechart](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/StateChart)
-
 - [Improvement Documentation](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Improvement-Documentation)
 
 - [Version's Summary](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summarize)
