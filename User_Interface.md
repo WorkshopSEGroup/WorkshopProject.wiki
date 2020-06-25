@@ -12,6 +12,8 @@
 
 # Version 4 - Final
 
-- [StateChart](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Statechart_V4)
+- [StateChart- V3 Refactoring](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Statechart_V3_refactoring)
+
+- [StateChart- V3 Refactoring](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Statechart_V4)
 
 - [GUI Requirements](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/GUIrequirements_V4)
