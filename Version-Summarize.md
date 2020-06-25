@@ -5,4 +5,4 @@
 # Version 3 - Persistence
 [Version Summary](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summary-V3)
 # Version 4 - Final
-[Version Summary](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summary-V4) - TODO
+[Version Summary](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summary-V4) 
