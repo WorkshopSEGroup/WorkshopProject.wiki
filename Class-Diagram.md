@@ -10,5 +10,5 @@
 # Version 3 - Persistence
 > [White Class Diagram](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Class_Diagram_V3)
 
-# Version 3 - Final       TODO
+# Version 4 - Final       TODO
 > [White Class Diagram](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Class_Diagram_V4)
