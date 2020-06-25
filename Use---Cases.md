@@ -104,7 +104,7 @@
 > - [UC 2.5 - Search Products](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.5_V4)
 > - [UC 2.6 - Save Products To Basket](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.6_V4)
 > - [UC 2.7 - View And Update Shopping Cart](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.7_V4)
-> - [UC 2.8 - Purchase Products](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.8_V4) - TODO
+> - [UC 2.8 - Purchase Products](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-2.8_V4)
 > - [UC 3.1 - Logout](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-3.1_V4)
 > - [UC 3.2 - Open Store](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-3.2_V4)
 > - [UC 3.7 - View Personal Purchase History](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-3.7_V4)
@@ -118,6 +118,6 @@
 > - [UC 4.10 - View Stores' Purchase History](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-4.10_V4)
 > - [UC 5.1 - Manage Store](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-5.1_V4)
 > - [UC 6.4 - View Purchase History Of Users And Stores](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-6.4_V4)
-> - [UC 6.5 - View Daily Cuts Statistics Of Users](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-6.5_V4) - TODO
+> - [UC 6.5 - View Daily Cuts Statistics Of Users](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-6.5_V4) 
 > - [UC 7 - Commit Transaction on Payment System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-7_V4)
 > - [UC 8 - Commit Transaction on Delivery System](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/UC-8_V4)
