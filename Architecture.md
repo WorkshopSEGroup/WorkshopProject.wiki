@@ -12,4 +12,7 @@
 
 > [Arcitecture V3 - Persistence](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Architecture-V3)
 
+# Version 4 - Final
+> [Arcitecture V4 - Final](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Architecture-V2_refactoring)
+
 
