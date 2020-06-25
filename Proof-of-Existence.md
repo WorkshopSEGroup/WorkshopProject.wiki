@@ -11,4 +11,4 @@
 [Proof of Existence](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Proof-of-Existence-V3)
 
 # Version 4 - Final
-[Proof of Existence](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Proof-of-Existence-V4) - TODO
+[Proof of Existence](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Proof-of-Existence-V4) 
